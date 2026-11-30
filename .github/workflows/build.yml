@@ -12,21 +12,24 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install LLVM & Python Pillow
+      - name: Install LLVM, Python Pillow & Unzip
         run: |
           sudo apt-get update
-          sudo apt-get install -y clang lld llvm python3-pil
+          sudo apt-get install -y clang lld llvm python3-pil unzip
 
-      - name: Build Payload
+      - name: Unpack & Build Payload
         run: |
-          BUILD_SCRIPT=$(find . -maxdepth 3 -name "build.sh" | head -n 1)
+          ZIP_FILE=$(find . -maxdepth 2 -name "*.zip" | head -n 1)
+          if [ -n "$ZIP_FILE" ]; then
+            unzip -q "$ZIP_FILE" -d unpacked
+          fi
+          BUILD_SCRIPT=$(find . -maxdepth 4 -name "build.sh" | head -n 1)
           if [ -z "$BUILD_SCRIPT" ]; then
-            echo "build.sh not found anywhere in repository! Files present:"
+            echo "build.sh not found!"
             ls -la
             exit 1
           fi
           PROJECT_DIR=$(dirname "$BUILD_SCRIPT")
-          echo "Found project in: $PROJECT_DIR"
           cd "$PROJECT_DIR"
           chmod +x build.sh
           ./build.sh
