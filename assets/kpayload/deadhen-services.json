@@ -1,0 +1,611 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "name": "ftp",
+      "file": "ftp_server.bin",
+      "sha256": "50d2662fdd110170a2970461ac18ba9e0ccf7b75828e0c28fb4354f068c8cb6d",
+      "file_size": 31968,
+      "span": 65536,
+      "entry": 27728,
+      "import_call": 27738,
+      "import_loader": 24752,
+      "window_start": 557516,
+      "window_end": 589484,
+      "event_name": 31587,
+      "event_thread": 32600,
+      "imports": [
+        {
+          "slot": 32560,
+          "name_offset": 30469,
+          "name": "sysctlbyname"
+        },
+        {
+          "slot": 32088,
+          "name_offset": 30482,
+          "name": "sceKernelSleep"
+        },
+        {
+          "slot": 32440,
+          "name_offset": 30497,
+          "name": "sceKernelUsleep"
+        },
+        {
+          "slot": 32488,
+          "name_offset": 30513,
+          "name": "scePthreadCreate"
+        },
+        {
+          "slot": 32224,
+          "name_offset": 30530,
+          "name": "scePthreadExit"
+        },
+        {
+          "slot": 32456,
+          "name_offset": 30545,
+          "name": "scePthreadJoin"
+        },
+        {
+          "slot": 32064,
+          "name_offset": 30560,
+          "name": "scePthreadDetach"
+        },
+        {
+          "slot": 32472,
+          "name_offset": 30577,
+          "name": "pthread_self"
+        },
+        {
+          "slot": 32160,
+          "name_offset": 30590,
+          "name": "sceKernelCreateEventFlag"
+        },
+        {
+          "slot": 32528,
+          "name_offset": 30615,
+          "name": "sceKernelOpenEventFlag"
+        },
+        {
+          "slot": 32208,
+          "name_offset": 30638,
+          "name": "sceKernelSetEventFlag"
+        },
+        {
+          "slot": 32328,
+          "name_offset": 30660,
+          "name": "sceKernelWaitEventFlag"
+        },
+        {
+          "slot": 32248,
+          "name_offset": 30683,
+          "name": "scePthreadMutexInit"
+        },
+        {
+          "slot": 32032,
+          "name_offset": 30703,
+          "name": "scePthreadMutexDestroy"
+        },
+        {
+          "slot": 32496,
+          "name_offset": 30726,
+          "name": "scePthreadMutexLock"
+        },
+        {
+          "slot": 32368,
+          "name_offset": 30746,
+          "name": "scePthreadMutexUnlock"
+        },
+        {
+          "slot": 32288,
+          "name_offset": 30768,
+          "name": "sceKernelLoadStartModule"
+        },
+        {
+          "slot": 32264,
+          "name_offset": 30793,
+          "name": "__error"
+        },
+        {
+          "slot": 32128,
+          "name_offset": 30816,
+          "name": "sceNetSocket"
+        },
+        {
+          "slot": 32352,
+          "name_offset": 30829,
+          "name": "sceNetSocketClose"
+        },
+        {
+          "slot": 32432,
+          "name_offset": 30847,
+          "name": "sceNetConnect"
+        },
+        {
+          "slot": 32216,
+          "name_offset": 30861,
+          "name": "sceNetSend"
+        },
+        {
+          "slot": 32400,
+          "name_offset": 30872,
+          "name": "sceNetRecv"
+        },
+        {
+          "slot": 32344,
+          "name_offset": 30883,
+          "name": "sceNetSetsockopt"
+        },
+        {
+          "slot": 32480,
+          "name_offset": 30900,
+          "name": "sceNetListen"
+        },
+        {
+          "slot": 32416,
+          "name_offset": 30913,
+          "name": "sceNetBind"
+        },
+        {
+          "slot": 32536,
+          "name_offset": 30924,
+          "name": "sceNetAccept"
+        },
+        {
+          "slot": 32552,
+          "name_offset": 30937,
+          "name": "sceNetSocketAbort"
+        },
+        {
+          "slot": 32184,
+          "name_offset": 30955,
+          "name": "sceNetGetsockname"
+        },
+        {
+          "slot": 32120,
+          "name_offset": 30973,
+          "name": "sceNetInetNtop"
+        },
+        {
+          "slot": 32144,
+          "name_offset": 30988,
+          "name": "sceNetInetPton"
+        },
+        {
+          "slot": 32280,
+          "name_offset": 31003,
+          "name": "sceNetHtonl"
+        },
+        {
+          "slot": 32192,
+          "name_offset": 31015,
+          "name": "sceNetHtons"
+        },
+        {
+          "slot": 32080,
+          "name_offset": 31045,
+          "name": "sceNetCtlInit"
+        },
+        {
+          "slot": 32448,
+          "name_offset": 31059,
+          "name": "sceNetCtlTerm"
+        },
+        {
+          "slot": 32104,
+          "name_offset": 31073,
+          "name": "sceNetCtlGetInfo"
+        },
+        {
+          "slot": 32240,
+          "name_offset": 31090,
+          "name": "sceNetCtlCheckCallback"
+        },
+        {
+          "slot": 32512,
+          "name_offset": 31113,
+          "name": "sceNetCtlRegisterCallback"
+        },
+        {
+          "slot": 32256,
+          "name_offset": 31139,
+          "name": "sceNetCtlUnregisterCallback"
+        },
+        {
+          "slot": 32112,
+          "name_offset": 31191,
+          "name": "malloc"
+        },
+        {
+          "slot": 32568,
+          "name_offset": 31198,
+          "name": "free"
+        },
+        {
+          "slot": 32176,
+          "name_offset": 31203,
+          "name": "calloc"
+        },
+        {
+          "slot": 32304,
+          "name_offset": 31210,
+          "name": "realloc"
+        },
+        {
+          "slot": 32360,
+          "name_offset": 31218,
+          "name": "memset"
+        },
+        {
+          "slot": 32096,
+          "name_offset": 31225,
+          "name": "memcpy"
+        },
+        {
+          "slot": 32040,
+          "name_offset": 31232,
+          "name": "strcpy"
+        },
+        {
+          "slot": 32296,
+          "name_offset": 31239,
+          "name": "strncpy"
+        },
+        {
+          "slot": 32200,
+          "name_offset": 31247,
+          "name": "strcat"
+        },
+        {
+          "slot": 32320,
+          "name_offset": 31254,
+          "name": "strncat"
+        },
+        {
+          "slot": 32504,
+          "name_offset": 31262,
+          "name": "strlen"
+        },
+        {
+          "slot": 32392,
+          "name_offset": 31269,
+          "name": "strcmp"
+        },
+        {
+          "slot": 32152,
+          "name_offset": 31276,
+          "name": "strtol"
+        },
+        {
+          "slot": 32056,
+          "name_offset": 31283,
+          "name": "strerror"
+        },
+        {
+          "slot": 32424,
+          "name_offset": 31302,
+          "name": "sprintf"
+        },
+        {
+          "slot": 32072,
+          "name_offset": 31292,
+          "name": "snprintf"
+        },
+        {
+          "slot": 32048,
+          "name_offset": 31301,
+          "name": "vsprintf"
+        },
+        {
+          "slot": 32312,
+          "name_offset": 31310,
+          "name": "sscanf"
+        },
+        {
+          "slot": 32520,
+          "name_offset": 31317,
+          "name": "strchr"
+        },
+        {
+          "slot": 32168,
+          "name_offset": 31324,
+          "name": "strrchr"
+        },
+        {
+          "slot": 32232,
+          "name_offset": 31332,
+          "name": "strstr"
+        },
+        {
+          "slot": 32376,
+          "name_offset": 31339,
+          "name": "time"
+        },
+        {
+          "slot": 32408,
+          "name_offset": 31344,
+          "name": "gmtime_s"
+        },
+        {
+          "slot": 32336,
+          "name_offset": 31353,
+          "name": "strdup"
+        },
+        {
+          "slot": 32272,
+          "name_offset": 31360,
+          "name": "rand"
+        },
+        {
+          "slot": 32384,
+          "name_offset": 31365,
+          "name": "opendir"
+        },
+        {
+          "slot": 32136,
+          "name_offset": 31373,
+          "name": "readdir"
+        },
+        {
+          "slot": 32544,
+          "name_offset": 31381,
+          "name": "closedir"
+        },
+        {
+          "slot": 32464,
+          "name_offset": 31416,
+          "name": "sceSysmoduleLoadModuleInternal"
+        }
+      ],
+      "packaged_sha256": "4825941cf2e6d9012c8709b801beac81cb7455b496aa2bf605a526b2a841ba4a",
+      "event_flag": 32584
+    },
+    {
+      "name": "binloader",
+      "file": "payloader_server.bin",
+      "sha256": "586efe78462e15d1413fd11a92b8ed2e57a4d6781942c5cee1c91427d41a590a",
+      "file_size": 10308,
+      "span": 65536,
+      "entry": 7584,
+      "import_call": 7594,
+      "import_loader": 5584,
+      "window_start": 600828,
+      "window_end": 611136,
+      "event_name": 9205,
+      "event_thread": 10720,
+      "imports": [
+        {
+          "slot": 10672,
+          "name_offset": 9326,
+          "name": "sysctlbyname"
+        },
+        {
+          "slot": 10488,
+          "name_offset": 9339,
+          "name": "__error"
+        },
+        {
+          "slot": 10392,
+          "name_offset": 9357,
+          "name": "sleep"
+        },
+        {
+          "slot": 10584,
+          "name_offset": 9347,
+          "name": "sceKernelUsleep"
+        },
+        {
+          "slot": 10616,
+          "name_offset": 9363,
+          "name": "scePthreadCreate"
+        },
+        {
+          "slot": 10456,
+          "name_offset": 9380,
+          "name": "scePthreadExit"
+        },
+        {
+          "slot": 10600,
+          "name_offset": 9395,
+          "name": "scePthreadJoin"
+        },
+        {
+          "slot": 10464,
+          "name_offset": 9410,
+          "name": "scePthreadYield"
+        },
+        {
+          "slot": 10328,
+          "name_offset": 9426,
+          "name": "scePthreadCancel"
+        },
+        {
+          "slot": 10408,
+          "name_offset": 9443,
+          "name": "sceKernelCreateEventFlag"
+        },
+        {
+          "slot": 10648,
+          "name_offset": 9468,
+          "name": "sceKernelOpenEventFlag"
+        },
+        {
+          "slot": 10440,
+          "name_offset": 9491,
+          "name": "sceKernelSetEventFlag"
+        },
+        {
+          "slot": 10528,
+          "name_offset": 9513,
+          "name": "sceKernelWaitEventFlag"
+        },
+        {
+          "slot": 10504,
+          "name_offset": 9536,
+          "name": "sceKernelLoadStartModule"
+        },
+        {
+          "slot": 10336,
+          "name_offset": 9561,
+          "name": "sceKernelGettimeofday"
+        },
+        {
+          "slot": 10400,
+          "name_offset": 9598,
+          "name": "sceNetSocket"
+        },
+        {
+          "slot": 10544,
+          "name_offset": 9611,
+          "name": "sceNetSocketClose"
+        },
+        {
+          "slot": 10664,
+          "name_offset": 9629,
+          "name": "sceNetSocketAbort"
+        },
+        {
+          "slot": 10560,
+          "name_offset": 9647,
+          "name": "sceNetRecv"
+        },
+        {
+          "slot": 10448,
+          "name_offset": 9658,
+          "name": "sceNetSend"
+        },
+        {
+          "slot": 10608,
+          "name_offset": 9669,
+          "name": "sceNetListen"
+        },
+        {
+          "slot": 10568,
+          "name_offset": 9682,
+          "name": "sceNetBind"
+        },
+        {
+          "slot": 10656,
+          "name_offset": 9693,
+          "name": "sceNetAccept"
+        },
+        {
+          "slot": 10536,
+          "name_offset": 9706,
+          "name": "sceNetSetsockopt"
+        },
+        {
+          "slot": 10424,
+          "name_offset": 9723,
+          "name": "sceNetHtons"
+        },
+        {
+          "slot": 10384,
+          "name_offset": 9735,
+          "name": "sceNetInetNtop"
+        },
+        {
+          "slot": 10352,
+          "name_offset": 9768,
+          "name": "sceNetCtlInit"
+        },
+        {
+          "slot": 10592,
+          "name_offset": 9782,
+          "name": "sceNetCtlTerm"
+        },
+        {
+          "slot": 10368,
+          "name_offset": 9796,
+          "name": "sceNetCtlGetInfo"
+        },
+        {
+          "slot": 10472,
+          "name_offset": 9813,
+          "name": "sceNetCtlCheckCallback"
+        },
+        {
+          "slot": 10640,
+          "name_offset": 9836,
+          "name": "sceNetCtlRegisterCallback"
+        },
+        {
+          "slot": 10480,
+          "name_offset": 9862,
+          "name": "sceNetCtlUnregisterCallback"
+        },
+        {
+          "slot": 10376,
+          "name_offset": 9914,
+          "name": "malloc"
+        },
+        {
+          "slot": 10680,
+          "name_offset": 9921,
+          "name": "free"
+        },
+        {
+          "slot": 10416,
+          "name_offset": 9926,
+          "name": "calloc"
+        },
+        {
+          "slot": 10512,
+          "name_offset": 9933,
+          "name": "realloc"
+        },
+        {
+          "slot": 10552,
+          "name_offset": 9941,
+          "name": "memset"
+        },
+        {
+          "slot": 10360,
+          "name_offset": 9948,
+          "name": "memcpy"
+        },
+        {
+          "slot": 10344,
+          "name_offset": 9955,
+          "name": "snprintf"
+        },
+        {
+          "slot": 10496,
+          "name_offset": 9964,
+          "name": "strncmp"
+        },
+        {
+          "slot": 10632,
+          "name_offset": 9972,
+          "name": "strlen"
+        },
+        {
+          "slot": 10320,
+          "name_offset": 9979,
+          "name": "strcpy"
+        },
+        {
+          "slot": 10432,
+          "name_offset": 9986,
+          "name": "strcat"
+        },
+        {
+          "slot": 10624,
+          "name_offset": 9993,
+          "name": "strspn"
+        },
+        {
+          "slot": 10576,
+          "name_offset": 10000,
+          "name": "strcspn"
+        },
+        {
+          "slot": 10520,
+          "name_offset": 10008,
+          "name": "sscanf"
+        }
+      ],
+      "packaged_sha256": "0c76eeb3100cc97ac0939faedd83d64d1bd7a0a4c2907bbbdfb1f61db76750bb",
+      "event_flag": 10696
+    }
+  ]
+}

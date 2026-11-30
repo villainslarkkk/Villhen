@@ -1,0 +1,8 @@
+{
+  "source_sha256": "61705f18b7da71241c4e267bf75a362e5ed24ecd7cc5871cfb74d2e54b2a4d6e",
+  "dds_encoder": "bc3-rgba-mips-v1",
+  "deadhen-avatar.png": "c688266139a27196a30f7f90486ad1fd92690860dacae31a9004b8de197739b7",
+  "deadhen-overlay.png": "07db2d2aa15db5c6df15052ecdd2bb9c0d843132ba03c5c259d6c51674e32f25",
+  "deadhen-splash.png": "1d9b292ec74e4ce571e79b20b4d55c3bbc2fe4d17be734f33ee9363eeaa11c8b",
+  "deadhen-home.dds": "f309dd637a6c79982e18544fe49ee8e4e19f7f4405026e89d78f4109a6aff692"
+}
