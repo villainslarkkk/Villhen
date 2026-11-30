@@ -1,0 +1,7 @@
+cd /home/janikarandalu/DeadHEN
+python3 forward.py
+
+# Open the printed public PS4 browser URL, including ?key=..., on the PS4.
+# Enter the printed Daily code. Keep this terminal open.
+# The public link is also saved in public-url.txt while the tunnel is running.
+# Windows: double-click forward.bat (requires Python and cloudflared).

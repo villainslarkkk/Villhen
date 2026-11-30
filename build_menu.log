@@ -1,0 +1,299 @@
+== proto.h
+wrote C:\Users\dell\Desktop\fix\include\goldhen\proto.h (168 prototypes)
+== loader objects
+== loader link
+loader.bin 9572 bytes (budget 26624)
+== image extent
+loader image extent ends at 0x9262025a0 (kpayload starts at 0x926206800)
+== kpayload objects
+C:/Users/dell/Desktop/fix/src/kpayload/handlers.c:20:37: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   20 |   iVar1 = proc_vm_map_alloc(param_1,&local_20,param_2[1],param_2[2]);
+      |                                     ^~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:104:40: note: passing argument to parameter 'param_2' here
+  104 | int proc_vm_map_alloc(s64 param_1,s64 *param_2,s64 param_3,u64 param_4);
+      |                                        ^
+1 warning generated.
+C:/Users/dell/Desktop/fix/src/kpayload/hooks.c:758:10: warning: assigning to 's64 *' (aka 'long *') from 'u64 *' (aka 'unsigned long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  758 |   plVar3 = dev_console;
+      |          ^ ~~~~~~~~~~~
+1 warning generated.
+C:/Users/dell/Desktop/fix/src/kpayload/klog.c:74:53: warning: address of function 'sys_socket' will always evaluate to 'true' [-Wpointer-bool-conversion]
+   74 |   if (s_fd >= 0 || !ip || !port || !sys_connect || !sys_socket)
+      |                                                    ~^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/klog.c:74:53: note: prefix with the address-of operator to silence this warning
+   74 |   if (s_fd >= 0 || !ip || !port || !sys_connect || !sys_socket)
+      |                                                     ^
+      |                                                     &
+C:/Users/dell/Desktop/fix/src/kpayload/klog.c:74:37: warning: address of function 'sys_connect' will always evaluate to 'true' [-Wpointer-bool-conversion]
+   74 |   if (s_fd >= 0 || !ip || !port || !sys_connect || !sys_socket)
+      |                                    ~^~~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/klog.c:74:37: note: prefix with the address-of operator to silence this warning
+   74 |   if (s_fd >= 0 || !ip || !port || !sys_connect || !sys_socket)
+      |                                     ^
+      |                                     &
+2 warnings generated.
+C:/Users/dell/Desktop/fix/src/kpayload/misc.c:186:19: warning: assigning to 'char *' from 'volatile u8 *' (aka 'volatile unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  186 |           pcVar20 = g_bytes_00198246;
+      |                   ^ ~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/misc.c:188:18: warning: assigning to 'char *' from 'volatile u8 *' (aka 'volatile unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  188 |           pcVar9 = g_bytes_0019822e;
+      |                  ^ ~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/misc.c:250:19: warning: assigning to 'char *' from 'volatile u8 *' (aka 'volatile unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  250 |           pcVar20 = g_bytes_00198258;
+      |                   ^ ~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/misc.c:251:18: warning: assigning to 'char *' from 'volatile u8 *' (aka 'volatile unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  251 |           pcVar9 = g_bytes_00198246;
+      |                  ^ ~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/misc.c:390:11: warning: cast to smaller integer type 'char' from 'u8 *' (aka 'unsigned char *') [-Wpointer-to-int-cast]
+  390 |   bVar4 = (char)pbVar15 - (char)param_1;
+      |           ^~~~~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/misc.c:390:27: warning: cast to smaller integer type 'char' from 'u8 *' (aka 'unsigned char *') [-Wpointer-to-int-cast]
+  390 |   bVar4 = (char)pbVar15 - (char)param_1;
+      |                           ^~~~~~~~~~~~~
+6 warnings generated.
+C:/Users/dell/Desktop/fix/src/kpayload/patches.c:219:17: warning: comparison of distinct pointer types ('int (*)()' and 'void (*)(void)') [-Wcompare-distinct-pointer-types]
+  219 |   if ((((pcVar1 != (void (*)(void))0x0) && (iVar3 = (*pcVar1)(), iVar3 != 0)) &&
+      |          ~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/patches.c:220:30: warning: comparison of distinct pointer types ('u64 (*)()' (aka 'unsigned long (*)()') and 'void (*)(void)') [-Wcompare-distinct-pointer-types]
+  220 |       (sceSblDevActSetStatus != (void (*)(void))0x0 && local_94 != 0)) && (local_90 != 0)) {
+      |        ~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+C:/Users/dell/Desktop/fix/src/kpayload/pkg.c:71:44: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   71 |     collect_all_title_versions(0,&local_28,&local_20);
+      |                                            ^~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/pkg.c:8:63: note: passing argument to parameter 'param_3' here
+    8 | void collect_all_title_versions(s64 param_1,s64 *param_2,s64 *param_3)
+      |                                                               ^
+C:/Users/dell/Desktop/fix/src/kpayload/pkg.c:172:66: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  172 |         iVar10 = (int)LO128(read_pkg_entry_to_buffer(uVar1,iVar9,&local_c0,iVar10,0,0));
+      |                                                                  ^~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/types.h:59:29: note: expanded from macro 'LO128'
+   59 | #define LO128(e) (((u128_t)(e)).lo)
+      |                             ^
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:114:62: note: passing argument to parameter 'param_3' here
+  114 | u128_t read_pkg_entry_to_buffer(u64 param_1,u32 param_2,s64 *param_3,u64 param_4, u32 param_5,u64 param_6);
+      |                                                              ^
+2 warnings generated.
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:263:49: warning: passing 'u64[2]' (aka 'unsigned long[2]') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  263 |   iVar1 = load_elf_in_process(param_1,param_2,0,local_30,param_3);
+      |                                                 ^~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:85:67: note: passing argument to parameter 'param_4' here
+   85 | u64 load_elf_in_process(u64 param_1,s64 param_2,s64 *param_3,s64 *param_4,s64 param_5);
+      |                                                                   ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:264:75: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  264 |   if (((iVar1 != 0) || (iVar1 = snapshot_vm_map_entries(param_1,&local_40,&local_38), iVar1 != 0)) ||
+      |                                                                           ^~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:149:57: note: passing argument to parameter 'count_out' here
+  149 | int snapshot_vm_map_entries(s64 process, s64 *out, s64 *count_out);
+      |                                                         ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1037:85: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1037 |     iVar3 = proc_write_mem(param_1,local_228,(s64)g_bytes_00187c4c,g_bytes_001879cc,&local_218);
+      |                                                                                     ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:107:64: note: passing argument to parameter 'done' here
+  107 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1068:67: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1068 |         iVar3 = proc_write_mem(param_1,lVar1 + 0x15,uVar4,param_2,&local_218);
+      |                                                                   ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:107:64: note: passing argument to parameter 'done' here
+  107 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1070:70: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1070 |             (uVar4 = proc_write_mem(param_1,lVar1 + 0xc,8,&local_210,&local_218), (int)uVar4 == 0)) &&
+      |                                                                      ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:107:64: note: passing argument to parameter 'done' here
+  107 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1072:70: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1072 |             (uVar4 = proc_write_mem(param_1,lVar1 + 0x81,1,local_23c,&local_218), (int)uVar4 == 0))))
+      |                                                                      ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:107:64: note: passing argument to parameter 'done' here
+  107 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1078:69: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1078 |               read_process_memory(param_1,lVar1 + 0x79,8,&local_208,&local_218);
+      |                                                                     ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:115:69: note: passing argument to parameter 'done' here
+  115 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                     ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1081:75: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1081 |             iVar3 = read_process_memory(param_1,lVar1 + 0x14,1,&local_229,&local_218);
+      |                                                                           ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:115:69: note: passing argument to parameter 'done' here
+  115 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                     ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1176:37: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1176 |   uVar4 = proc_vm_map_alloc(param_1,&local_230,uVar8,0);
+      |                                     ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:104:40: note: passing argument to parameter 'param_2' here
+  104 | int proc_vm_map_alloc(s64 param_1,s64 *param_2,s64 param_3,u64 param_4);
+      |                                        ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1192:91: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1192 |           uVar4 = proc_write_mem(param_1,local_220,(s64)g_bytes_001881c8,g_bytes_00188140,&local_210);
+      |                                                                                           ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1229:71: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1229 |               uVar8 = proc_write_mem(param_1,lVar1 + 0xd,8,&local_230,&local_210);
+      |                                                                       ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1231:76: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1231 |                  (uVar8 = proc_write_mem(param_1,lVar1 + 0x15,8,&local_208,&local_210),
+      |                                                                            ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1238:80: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1238 |                   uVar8 = read_process_memory(param_1,lVar1 + 0xc,1,&local_221,&local_210);
+      |                                                                                ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1133:69: note: passing argument to parameter 'done' here
+ 1133 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                     ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1326:87: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1326 |       uVar5 = proc_write_mem(param_1,local_250,(s64)g_bytes_00187f9c,g_bytes_00187e6c,puVar2);
+      |                                                                                       ^~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1330:60: warning: passing 'u64[7]' (aka 'unsigned long[7]') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1330 |         uVar5 = snapshot_vm_map_entries(param_1,&local_240,local_238);
+      |                                                            ^~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:149:57: note: passing argument to parameter 'count_out' here
+  149 | int snapshot_vm_map_entries(s64 process, s64 *out, s64 *count_out);
+      |                                                         ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1404:71: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1404 |               uVar7 = proc_write_mem(param_1,lVar3 + 0xe,8,&local_260,puVar2);
+      |                                                                       ^~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1407:79: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1407 |                       (uVar7 = proc_write_mem(param_1,lVar3 + 0xd,1,local_264,puVar2), (int)uVar7 == 0
+      |                                                                               ^~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1408:90: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1408 |                       )) && (uVar7 = proc_write_mem(param_1,lVar3 + 0x16,8,local_238 + 2,puVar2),
+      |                                                                                          ^~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1410:83: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1410 |                     ((uVar7 = proc_write_mem(param_1,lVar3 + 0x1e,8,local_238 + 3,puVar2),
+      |                                                                                   ^~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1412:83: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1412 |                      (uVar7 = proc_write_mem(param_1,lVar3 + 0x26,8,local_238 + 4,puVar2),
+      |                                                                                   ^~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1414:80: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1414 |                   (uVar7 = proc_write_mem(param_1,lVar3 + 0x2e,8,local_238 + 5,puVar2),
+      |                                                                                ^~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1416:80: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1416 |                  ((uVar7 = proc_write_mem(param_1,lVar3 + 0x36,8,local_238 + 6,puVar2),
+      |                                                                                ^~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1422:80: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1422 |                   uVar7 = read_process_memory(param_1,lVar3 + 0xc,1,&local_251,puVar2);
+      |                                                                                ^~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1133:69: note: passing argument to parameter 'done' here
+ 1133 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                     ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1474:37: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1474 |   iVar2 = proc_vm_map_alloc(param_1,&local_30,uVar3,0);
+      |                                     ^~~~~~~~~
+C:/Users/dell/Desktop/fix/include\goldhen/proto.h:104:40: note: passing argument to parameter 'param_2' here
+  104 | int proc_vm_map_alloc(s64 param_1,s64 *param_2,s64 param_3,u64 param_4);
+      |                                        ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1576:85: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1576 |     iVar3 = proc_write_mem(param_1,local_228,(s64)g_bytes_00187e68,g_bytes_00187c50,&local_218);
+      |                                                                                     ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1606:69: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1606 |            (iVar3 = proc_write_mem(param_1,lVar1 + 0x15,8,local_240,&local_218), iVar3 == 0)) &&
+      |                                                                     ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1607:68: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1607 |           (uVar4 = proc_write_mem(param_1,lVar1 + 0xc,8,&local_210,&local_218), (int)uVar4 == 0)) &&
+      |                                                                    ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1609:68: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1609 |           (uVar4 = proc_write_mem(param_1,lVar1 + 0x81,1,local_244,&local_218), (int)uVar4 == 0)))) {
+      |                                                                    ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1126:64: note: passing argument to parameter 'done' here
+ 1126 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1614:67: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1614 |             read_process_memory(param_1,lVar1 + 0x1d,8,&local_208,&local_218);
+      |                                                                   ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1133:69: note: passing argument to parameter 'done' here
+ 1133 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                     ^
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1617:73: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+ 1617 |           iVar3 = read_process_memory(param_1,lVar1 + 0x14,1,&local_229,&local_218);
+      |                                                                         ^~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/process.c:1133:69: note: passing argument to parameter 'done' here
+ 1133 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                     ^
+30 warnings generated.
+C:/Users/dell/Desktop/fix/src/kpayload/vm.c:15:10: warning: assigning to 's64 *' (aka 'long *') from 'u64 *' (aka 'unsigned long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   15 |   plVar2 = SBL_DRIVER_MAPPED_PAGES;
+      |          ^ ~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/fix/src/kpayload/vm.c:36:10: warning: assigning to 's64 *' (aka 'long *') from 'u64 *' (aka 'unsigned long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   36 |   plVar2 = SBL_DRIVER_MAPPED_PAGES;
+      |          ^ ~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+== menu pthread bootstrap
+== kpayload data window
+Native menu: Dashboard, System Tools, Display & Monitoring (46843 bytes)
+== kpayload link
+kpayload.elf 631424 bytes, e_type 3, entry 0x22da, image range 0x0..0x9d2a0
+== compress + assemble goldhen.bin
+payload 631424 bytes -> stream 200383 bytes (75.8% of the slot)
+goldhen.bin 298776 bytes (0x48f18) (loader 0x6800 + zlib 200383 + pad 63809 + trailer 0x6f4)
+== payload preflight
+{
+  "firmware": "14.02",
+  "image_size": 298776,
+  "compressed_size": 200383,
+  "elf_size": 631424,
+  "elf_entry": 8922,
+  "elf_image_extent": 643744,
+  "services": [
+    "ftp",
+    "menu",
+    "shell",
+    "notify"
+  ],
+  "attempts": 15,
+  "delay_ticks": 500,
+  "stop_stage": 0,
+  "sha256": "882088d8af4ce70d159a260c632d2a91858862541b4f047518d0538f9343cb58",
+  "elf_sha256": "9d8b8baaa16130ae411a3ea959a718284ae6f3d1267a69de303dd40ab197a9e1"
+}
+== startup profiles
+== hashes
+af49d6cd5ea798614d2b968d99a731f14d341c0509671cee6ce21506978e0929 */c/Users/dell/Desktop/fix/build/loader.bin
+9d8b8baaa16130ae411a3ea959a718284ae6f3d1267a69de303dd40ab197a9e1 */c/Users/dell/Desktop/fix/build/kpayload.elf
+882088d8af4ce70d159a260c632d2a91858862541b4f047518d0538f9343cb58 */c/Users/dell/Desktop/fix/build/goldhen.bin
+== update Akatsuki payload
+Akatsuki goldhen.bin updated; original saved in build/akatsuki-original-goldhen.bin

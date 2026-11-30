@@ -1,0 +1,15 @@
++ set -euo pipefail
++++ dirname build.sh
+++ cd .
+++ pwd
++ ROOT='/c/Users/dell/Desktop/plutofix srx'
++ OUT='/c/Users/dell/Desktop/plutofix srx/build'
++ OBJ='/c/Users/dell/Desktop/plutofix srx/build/obj'
++ case "${1:-}" in
++ '[' '' = clean ']'
+++ find_tool clang
+++ local name=clang
+++ '[' -n '' ']'
+++ command -v clang
+++ command -v clang.exe
++ CC=

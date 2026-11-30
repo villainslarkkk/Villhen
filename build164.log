@@ -1,0 +1,301 @@
+== proto.h
+wrote C:\Users\dell\Desktop\plutofix srx\include\goldhen\proto.h (162 prototypes)
+== loader objects
+== loader link
+loader.bin 9572 bytes (budget 26624)
+== image extent
+loader image extent ends at 0x9262025a0 (kpayload starts at 0x926206800)
+== kpayload objects
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/handlers.c:20:37: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   20 |   iVar1 = proc_vm_map_alloc(param_1,&local_20,param_2[1],param_2[2]);
+      |                                     ^~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:101:40: note: passing argument to parameter 'param_2' here
+  101 | int proc_vm_map_alloc(s64 param_1,s64 *param_2,s64 param_3,u64 param_4);
+      |                                        ^
+1 warning generated.
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/hooks.c:796:10: warning: assigning to 's64 *' (aka 'long *') from 'u64 *' (aka 'unsigned long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  796 |   plVar3 = dev_console;
+      |          ^ ~~~~~~~~~~~
+1 warning generated.
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/klog.c:74:53: warning: address of function 'sys_socket' will always evaluate to 'true' [-Wpointer-bool-conversion]
+   74 |   if (s_fd >= 0 || !ip || !port || !sys_connect || !sys_socket)
+      |                                                    ~^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/klog.c:74:53: note: prefix with the address-of operator to silence this warning
+   74 |   if (s_fd >= 0 || !ip || !port || !sys_connect || !sys_socket)
+      |                                                     ^
+      |                                                     &
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/klog.c:74:37: warning: address of function 'sys_connect' will always evaluate to 'true' [-Wpointer-bool-conversion]
+   74 |   if (s_fd >= 0 || !ip || !port || !sys_connect || !sys_socket)
+      |                                    ~^~~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/klog.c:74:37: note: prefix with the address-of operator to silence this warning
+   74 |   if (s_fd >= 0 || !ip || !port || !sys_connect || !sys_socket)
+      |                                     ^
+      |                                     &
+2 warnings generated.
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/misc.c:186:19: warning: assigning to 'char *' from 'volatile u8 *' (aka 'volatile unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  186 |           pcVar20 = g_bytes_00198246;
+      |                   ^ ~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/misc.c:188:18: warning: assigning to 'char *' from 'volatile u8 *' (aka 'volatile unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  188 |           pcVar9 = g_bytes_0019822e;
+      |                  ^ ~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/misc.c:250:19: warning: assigning to 'char *' from 'volatile u8 *' (aka 'volatile unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  250 |           pcVar20 = g_bytes_00198258;
+      |                   ^ ~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/misc.c:251:18: warning: assigning to 'char *' from 'volatile u8 *' (aka 'volatile unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  251 |           pcVar9 = g_bytes_00198246;
+      |                  ^ ~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/misc.c:390:11: warning: cast to smaller integer type 'char' from 'u8 *' (aka 'unsigned char *') [-Wpointer-to-int-cast]
+  390 |   bVar4 = (char)pbVar15 - (char)param_1;
+      |           ^~~~~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/misc.c:390:27: warning: cast to smaller integer type 'char' from 'u8 *' (aka 'unsigned char *') [-Wpointer-to-int-cast]
+  390 |   bVar4 = (char)pbVar15 - (char)param_1;
+      |                           ^~~~~~~~~~~~~
+6 warnings generated.
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/patches.c:218:17: warning: comparison of distinct pointer types ('int (*)()' and 'void (*)(void)') [-Wcompare-distinct-pointer-types]
+  218 |   if ((((pcVar1 != (void (*)(void))0x0) && (iVar3 = (*pcVar1)(), iVar3 != 0)) &&
+      |          ~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/patches.c:219:30: warning: comparison of distinct pointer types ('u64 (*)()' (aka 'unsigned long (*)()') and 'void (*)(void)') [-Wcompare-distinct-pointer-types]
+  219 |       (sceSblDevActSetStatus != (void (*)(void))0x0 && local_94 != 0)) && (local_90 != 0)) {
+      |        ~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/pkg.c:71:44: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   71 |     collect_all_title_versions(0,&local_28,&local_20);
+      |                                            ^~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/pkg.c:8:63: note: passing argument to parameter 'param_3' here
+    8 | void collect_all_title_versions(s64 param_1,s64 *param_2,s64 *param_3)
+      |                                                               ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/pkg.c:172:66: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  172 |         iVar10 = (int)LO128(read_pkg_entry_to_buffer(uVar1,iVar9,&local_c0,iVar10,0,0));
+      |                                                                  ^~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/types.h:59:29: note: expanded from macro 'LO128'
+   59 | #define LO128(e) (((u128_t)(e)).lo)
+      |                             ^
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:111:62: note: passing argument to parameter 'param_3' here
+  111 | u128_t read_pkg_entry_to_buffer(u64 param_1,u32 param_2,s64 *param_3,u64 param_4, u32 param_5,u64 param_6);
+      |                                                              ^
+2 warnings generated.
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:262:49: warning: passing 'u64[2]' (aka 'unsigned long[2]') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  262 |   iVar1 = load_elf_in_process(param_1,param_2,0,local_30,param_3);
+      |                                                 ^~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:82:67: note: passing argument to parameter 'param_4' here
+   82 | u64 load_elf_in_process(u64 param_1,s64 param_2,s64 *param_3,s64 *param_4,s64 param_5);
+      |                                                                   ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:263:75: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  263 |   if (((iVar1 != 0) || (iVar1 = snapshot_vm_map_entries(param_1,&local_40,&local_38), iVar1 != 0)) ||
+      |                                                                           ^~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:143:57: note: passing argument to parameter 'count_out' here
+  143 | int snapshot_vm_map_entries(s64 process, s64 *out, s64 *count_out);
+      |                                                         ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:357:85: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  357 |     iVar3 = proc_write_mem(param_1,local_228,(s64)g_bytes_00187c4c,g_bytes_001879cc,&local_218);
+      |                                                                                     ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:104:64: note: passing argument to parameter 'done' here
+  104 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:388:67: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  388 |         iVar3 = proc_write_mem(param_1,lVar1 + 0x15,uVar4,param_2,&local_218);
+      |                                                                   ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:104:64: note: passing argument to parameter 'done' here
+  104 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:390:70: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  390 |             (uVar4 = proc_write_mem(param_1,lVar1 + 0xc,8,&local_210,&local_218), (int)uVar4 == 0)) &&
+      |                                                                      ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:104:64: note: passing argument to parameter 'done' here
+  104 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:392:70: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  392 |             (uVar4 = proc_write_mem(param_1,lVar1 + 0x81,1,local_23c,&local_218), (int)uVar4 == 0))))
+      |                                                                      ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:104:64: note: passing argument to parameter 'done' here
+  104 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:398:69: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  398 |               read_process_memory(param_1,lVar1 + 0x79,8,&local_208,&local_218);
+      |                                                                     ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:112:69: note: passing argument to parameter 'done' here
+  112 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                     ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:401:75: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  401 |             iVar3 = read_process_memory(param_1,lVar1 + 0x14,1,&local_229,&local_218);
+      |                                                                           ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:112:69: note: passing argument to parameter 'done' here
+  112 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done);
+      |                                                                     ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:496:37: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  496 |   uVar4 = proc_vm_map_alloc(param_1,&local_230,uVar8,0);
+      |                                     ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:101:40: note: passing argument to parameter 'param_2' here
+  101 | int proc_vm_map_alloc(s64 param_1,s64 *param_2,s64 param_3,u64 param_4);
+      |                                        ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:512:91: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  512 |           uVar4 = proc_write_mem(param_1,local_220,(s64)g_bytes_001881c8,g_bytes_00188140,&local_210);
+      |                                                                                           ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:549:71: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  549 |               uVar8 = proc_write_mem(param_1,lVar1 + 0xd,8,&local_230,&local_210);
+      |                                                                       ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:551:76: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  551 |                  (uVar8 = proc_write_mem(param_1,lVar1 + 0x15,8,&local_208,&local_210),
+      |                                                                            ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:558:80: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  558 |                   uVar8 = read_process_memory(param_1,lVar1 + 0xc,1,&local_221,&local_210);
+      |                                                                                ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:453:69: note: passing argument to parameter 'done' here
+  453 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                     ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:646:87: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  646 |       uVar5 = proc_write_mem(param_1,local_250,(s64)g_bytes_00187f9c,g_bytes_00187e6c,puVar2);
+      |                                                                                       ^~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:650:60: warning: passing 'u64[7]' (aka 'unsigned long[7]') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  650 |         uVar5 = snapshot_vm_map_entries(param_1,&local_240,local_238);
+      |                                                            ^~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:143:57: note: passing argument to parameter 'count_out' here
+  143 | int snapshot_vm_map_entries(s64 process, s64 *out, s64 *count_out);
+      |                                                         ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:724:71: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  724 |               uVar7 = proc_write_mem(param_1,lVar3 + 0xe,8,&local_260,puVar2);
+      |                                                                       ^~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:727:79: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  727 |                       (uVar7 = proc_write_mem(param_1,lVar3 + 0xd,1,local_264,puVar2), (int)uVar7 == 0
+      |                                                                               ^~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:728:90: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  728 |                       )) && (uVar7 = proc_write_mem(param_1,lVar3 + 0x16,8,local_238 + 2,puVar2),
+      |                                                                                          ^~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:730:83: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  730 |                     ((uVar7 = proc_write_mem(param_1,lVar3 + 0x1e,8,local_238 + 3,puVar2),
+      |                                                                                   ^~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:732:83: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  732 |                      (uVar7 = proc_write_mem(param_1,lVar3 + 0x26,8,local_238 + 4,puVar2),
+      |                                                                                   ^~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:734:80: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  734 |                   (uVar7 = proc_write_mem(param_1,lVar3 + 0x2e,8,local_238 + 5,puVar2),
+      |                                                                                ^~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:736:80: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  736 |                  ((uVar7 = proc_write_mem(param_1,lVar3 + 0x36,8,local_238 + 6,puVar2),
+      |                                                                                ^~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:742:80: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  742 |                   uVar7 = read_process_memory(param_1,lVar3 + 0xc,1,&local_251,puVar2);
+      |                                                                                ^~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:453:69: note: passing argument to parameter 'done' here
+  453 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                     ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:794:37: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  794 |   iVar2 = proc_vm_map_alloc(param_1,&local_30,uVar3,0);
+      |                                     ^~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/include\goldhen/proto.h:101:40: note: passing argument to parameter 'param_2' here
+  101 | int proc_vm_map_alloc(s64 param_1,s64 *param_2,s64 param_3,u64 param_4);
+      |                                        ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:896:85: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  896 |     iVar3 = proc_write_mem(param_1,local_228,(s64)g_bytes_00187e68,g_bytes_00187c50,&local_218);
+      |                                                                                     ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:926:69: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  926 |            (iVar3 = proc_write_mem(param_1,lVar1 + 0x15,8,local_240,&local_218), iVar3 == 0)) &&
+      |                                                                     ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:927:68: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  927 |           (uVar4 = proc_write_mem(param_1,lVar1 + 0xc,8,&local_210,&local_218), (int)uVar4 == 0)) &&
+      |                                                                    ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:929:68: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  929 |           (uVar4 = proc_write_mem(param_1,lVar1 + 0x81,1,local_244,&local_218), (int)uVar4 == 0)))) {
+      |                                                                    ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:446:64: note: passing argument to parameter 'done' here
+  446 | u64 proc_write_mem(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:934:67: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  934 |             read_process_memory(param_1,lVar1 + 0x1d,8,&local_208,&local_218);
+      |                                                                   ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:453:69: note: passing argument to parameter 'done' here
+  453 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                     ^
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:937:73: warning: passing 'u64 *' (aka 'unsigned long *') to parameter of type 's64 *' (aka 'long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+  937 |           iVar3 = read_process_memory(param_1,lVar1 + 0x14,1,&local_229,&local_218);
+      |                                                                         ^~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/process.c:453:69: note: passing argument to parameter 'done' here
+  453 | u64 read_process_memory(s64 pid, u64 addr, s64 nbyte, u64 buf, s64 *done)
+      |                                                                     ^
+30 warnings generated.
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/vm.c:15:10: warning: assigning to 's64 *' (aka 'long *') from 'u64 *' (aka 'unsigned long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   15 |   plVar2 = SBL_DRIVER_MAPPED_PAGES;
+      |          ^ ~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/dell/Desktop/plutofix srx/src/kpayload/vm.c:36:10: warning: assigning to 's64 *' (aka 'long *') from 'u64 *' (aka 'unsigned long *') converts between pointers to integer types with different sign [-Wpointer-sign]
+   36 |   plVar2 = SBL_DRIVER_MAPPED_PAGES;
+      |          ^ ~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+== kpayload data window
+window 0x86500 bytes from kpayload.elf [0x11e80,0x98380)
+== kpayload link
+kpayload.elf 618328 bytes, e_type 3, entry 0x1bf8, image range 0x0..0x9cf20
+== compress + assemble goldhen.bin
+payload 618328 bytes -> stream 259063 bytes (98.1% of the slot)
+goldhen.bin 298776 bytes (0x48f18) (loader 0x6800 + zlib 259063 + pad 5129 + trailer 0x6f4)
+== payload preflight
+{
+  "firmware": "14.02",
+  "image_size": 298776,
+  "compressed_size": 259063,
+  "elf_size": 618328,
+  "elf_entry": 7160,
+  "elf_image_extent": 642848,
+  "services": [
+    "ftp",
+    "klog",
+    "payloader",
+    "menu",
+    "shell",
+    "notify",
+    "preload"
+  ],
+  "attempts": 6,
+  "delay_ticks": 500,
+  "stop_stage": 0,
+  "sha256": "34e9964b6a4f7629e077a11ff7ad9d66c073c266b6e7cc30712231f32f4b4f52",
+  "elf_sha256": "e0aa9f8daf90343873d0b7268950ba6bad0f173de1964413f64e080a8b524929"
+}
+== startup profiles
+== hashes
+af49d6cd5ea798614d2b968d99a731f14d341c0509671cee6ce21506978e0929 */c/Users/dell/Desktop/plutofix srx/build/loader.bin
+e0aa9f8daf90343873d0b7268950ba6bad0f173de1964413f64e080a8b524929 */c/Users/dell/Desktop/plutofix srx/build/kpayload.elf
+34e9964b6a4f7629e077a11ff7ad9d66c073c266b6e7cc30712231f32f4b4f52 */c/Users/dell/Desktop/plutofix srx/build/goldhen.bin
+== update Akatsuki payload
+Akatsuki goldhen.bin updated; original saved in build/akatsuki-original-goldhen.bin
