@@ -1,0 +1,4 @@
+[DeadHEN] Invalid DeadHEN elf!
+[DeadHEN] Could not allocate memory for DeadHEN elf!
+[DeadHEN] Could not load DeadHEN elf!
+[DeadHEN] Installing DeadHEN in Kernel...
