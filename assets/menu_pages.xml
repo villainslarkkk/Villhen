@@ -1,0 +1,121 @@
+<setting_pages><setting_list id="permanent_jb" title="Permanent Jailbreak Mod" icon="file:///user/data/DeadHEN/deadhen.img">
+  <list id="pjb_persist_mode" title="Persistence mode">
+    <list_item id="pjb_webhost" title="Web host (default)" value="0" />
+    <list_item id="pjb_hdd_persist" title="HDD persistent (offline)" value="1" />
+    <list_item id="pjb_usb_persist" title="USB persistent (portable)" value="2" />
+    <list_item id="pjb_cache_persist" title="Browser cache exploit" value="3" />
+  </list>
+  <toggle_switch id="pjb_auto_exploit" title="Auto-exploit on cold boot" value="0" />
+  <toggle_switch id="pjb_kernel_cache" title="Cache kernel patches" value="0" />
+  <toggle_switch id="pjb_patch_verify" title="Verify patches on every boot" value="1" />
+  <toggle_switch id="pjb_stealth_mode" title="Stealth jailbreak mode" value="0" />
+  <toggle_switch id="pjb_anti_detect" title="Anti-detection engine" value="0" />
+  <toggle_switch id="pjb_anti_ban" title="Anti-ban protection" value="0" />
+  <toggle_switch id="pjb_cid_spoof" title="Console ID spoofer" value="0" />
+  <text_input id="pjb_cid_custom" title="Custom Console ID" value="" max_length="32" />
+  <toggle_switch id="pjb_idps_spoof" title="IDPS spoofer" value="0" />
+  <text_input id="pjb_idps_custom" title="Custom IDPS" value="" max_length="32" />
+  <toggle_switch id="pjb_psid_spoof" title="PSID spoofer" value="0" />
+  <toggle_switch id="pjb_mac_spoof" title="MAC address spoofer" value="0" />
+  <text_input id="pjb_mac_custom" title="Custom MAC address" value="" max_length="17" />
+  <toggle_switch id="pjb_sandbox_escape" title="Full sandbox escape" value="1" />
+  <toggle_switch id="pjb_root_fs" title="Root filesystem access" value="0" />
+  <toggle_switch id="pjb_kmod_loader" title="Kernel module loader" value="0" />
+  <text_input id="pjb_kmod_dir" title="Kernel module directory" value="/data/hen/kmod/" max_length="64" />
+  <toggle_switch id="pjb_syscall_hook" title="Syscall hook engine" value="0" />
+  <toggle_switch id="pjb_proc_hide" title="Hide jailbreak processes" value="0" />
+  <toggle_switch id="pjb_file_redirect" title="File redirection engine" value="0" />
+  <toggle_switch id="pjb_mem_protect_off" title="Disable memory protection" value="0" />
+  <toggle_switch id="pjb_dmap_access" title="Direct kernel memory map" value="0" />
+  <toggle_switch id="pjb_int_hook" title="Interrupt handler hooks" value="0" />
+  <toggle_switch id="pjb_thread_prio" title="Elevated thread priority" value="0" />
+  <toggle_switch id="pjb_watchdog" title="DeadHEN watchdog daemon" value="1" />
+  <toggle_switch id="pjb_crash_guard" title="Kernel crash guard" value="0" />
+  <toggle_switch id="pjb_boot_logo" title="Custom boot logo" value="0" />
+  <list id="pjb_exploit_chain" title="Exploit chain">
+    <list_item id="ec_kevent" title="kevent UAF (14.02 default)" value="0" />
+    <list_item id="ec_pipebuf" title="pipe buffer overflow" value="1" />
+    <list_item id="ec_racecond" title="Race condition (experimental)" value="2" />
+    <list_item id="ec_custom" title="Custom chain (advanced)" value="3" />
+  </list>
+  <list id="pjb_priv_level" title="Privilege level">
+    <list_item id="priv_user" title="Userland only (safest)" value="0" />
+    <list_item id="priv_root" title="Root + jail escape (default)" value="1" />
+    <list_item id="priv_kernel" title="Full kernel R/W" value="2" />
+    <list_item id="priv_ring0" title="Ring 0 (unrestricted)" value="3" />
+  </list>
+  <toggle_switch id="pjb_settings_persist" title="Persist custom settings on boot" value="1" />
+  <text_input id="pjb_settings_delay" title="Settings overwrite delay (ms)" value="6000" max_length="5" />
+</setting_list>
+
+
+<setting_list id="psn_bypass" title="PSN &amp; PS Plus Bypass" icon="file:///user/data/DeadHEN/deadhen.img">
+  <toggle_switch id="ps_plus_bypass" title="PS Plus subscription bypass" value="0" />
+  <list id="ps_plus_tier" title="PS Plus tier to spoof">
+    <list_item id="psp_essential" title="PS Plus Essential" value="0" />
+    <list_item id="psp_extra" title="PS Plus Extra" value="1" />
+    <list_item id="psp_premium" title="PS Plus Premium" value="2" />
+  </list>
+  <toggle_switch id="ps_plus_online" title="Online multiplayer bypass" value="0" />
+  <toggle_switch id="ps_plus_games" title="PS Plus game lock bypass" value="0" />
+  <toggle_switch id="ps_plus_cloud" title="Cloud save bypass" value="0" />
+  <toggle_switch id="psn_signin_bypass" title="PSN sign-in bypass" value="0" />
+  <toggle_switch id="psn_offline_auth" title="Offline PSN authentication" value="0" />
+  <toggle_switch id="psn_account_switch" title="Instant account switch" value="0" />
+  <toggle_switch id="psn_age_bypass" title="Age restriction bypass" value="0" />
+  <toggle_switch id="psn_region_bypass" title="PSN region bypass" value="0" />
+  <toggle_switch id="psn_payment_bypass" title="Payment verification bypass" value="0" />
+  <toggle_switch id="psn_2fa_bypass" title="2FA bypass for local ops" value="0" />
+  <toggle_switch id="fake_primary" title="Fake Primary PS4" value="1" />
+  <toggle_switch id="license_bypass" title="License verification bypass" value="0" />
+  <toggle_switch id="trial_extend" title="Trial timer bypass" value="0" />
+  <toggle_switch id="share_play_bypass" title="Share Play bypass" value="0" />
+</setting_list>
+
+
+<setting_list id="payload_options" title="Payload Options" icon="file:///user/data/DeadHEN/deadhen.img">
+  <list id="patch_set" title="Patch set">
+    <list_item id="patch_minimal" title="Minimal (boot-safe)" value="0" />
+    <list_item id="patch_standard" title="Standard (default)" value="1" />
+    <list_item id="patch_full" title="Full (all patches)" value="2" />
+    <list_item id="patch_custom" title="Custom (toggles below)" value="3" />
+  </list>
+  <toggle_switch id="exploit_fixes" title="Enable exploit fixes" value="1" />
+  <toggle_switch id="mmap_patches" title="Memory mapping patches" value="1" />
+  <toggle_switch id="fself_enable" title="Allow unsigned ELF / fSELF" value="1" />
+  <toggle_switch id="disable_aslr" title="Disable userland ASLR" value="0" />
+  <toggle_switch id="disable_kaslr_log" title="Report kernel base to log" value="0" />
+  <toggle_switch id="cr0_wp_disable" title="Disable kernel write protection" value="1" />
+  <toggle_switch id="syscall_unrestrict" title="Unrestrict syscalls" value="0" />
+  <toggle_switch id="mount_system_rw" title="Mount system partitions read/write" value="0" />
+  <toggle_switch id="block_updates" title="Block firmware updates" value="1" />
+  <toggle_switch id="nobd_patches" title="NoBD patches" value="0" />
+  <toggle_switch id="skip_patches" title="Skip userland patches" value="0" />
+  <toggle_switch id="shellcore_watchdog" title="Re-patch ShellCore on respawn" value="1" />
+  <toggle_switch id="uart_enable" title="Enable UART debug output" value="0" />
+  <toggle_switch id="verbose_boot" title="Verbose boot log" value="0" />
+  <toggle_switch id="patch_report" title="Show patch result summary" value="1" />
+  <list id="target_id" title="Target ID spoofer">
+    <list_item id="target_id_0x00" title="None (Retail)" value="0x00" />
+    <list_item id="target_id_0x80" title="Diagnostic" value="0x80" />
+    <list_item id="target_id_0x81" title="Devkit" value="0x81" />
+    <list_item id="target_id_0x82" title="Testkit" value="0x82" />
+    <list_item id="target_id_0x83" title="Japan" value="0x83" />
+    <list_item id="target_id_0x84" title="USA" value="0x84" />
+    <list_item id="target_id_0x85" title="Europe" value="0x85" />
+    <list_item id="target_id_0x86" title="Korea" value="0x86" />
+    <list_item id="target_id_0x87" title="United Kingdom" value="0x87" />
+    <list_item id="target_id_0x88" title="Mexico" value="0x88" />
+    <list_item id="target_id_0x89" title="Australia &amp; New Zealand" value="0x89" />
+    <list_item id="target_id_0x8A" title="South Asia" value="0x8A" />
+    <list_item id="target_id_0x8B" title="Taiwan" value="0x8B" />
+    <list_item id="target_id_0x8C" title="Russia" value="0x8C" />
+    <list_item id="target_id_0x8D" title="China" value="0x8D" />
+    <list_item id="target_id_0x8E" title="Hong Kong" value="0x8E" />
+    <list_item id="target_id_0x8F" title="Brazil" value="0x8F" />
+    <list_item id="target_id_0xA0" title="Kratos (Arcade)" value="0xA0" />
+  </list>
+</setting_list>
+
+
+</setting_pages>
